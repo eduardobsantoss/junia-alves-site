@@ -50,12 +50,12 @@ export const passos = [
 export const modos = [
   {
     tipo: 'Online', titulo: 'Do conforto da sua casa',
-    foto: { src: 'https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=1200&q=80', alt: 'Sala clara com plantas e luz natural' },
+    foto: { src: 'https://images.unsplash.com/photo-1612832164313-ac0d7e07b5ce?auto=format&fit=crop&w=1400&q=80', alt: 'Pessoa sorrindo no sofá de casa durante uma conversa por vídeo no notebook', semFiltro: true },
     itens: ['Videochamada em plataforma segura', 'Para todo o Brasil e brasileiros no exterior', 'Horários flexíveis, inclusive à noite'],
   },
   {
     tipo: 'Presencial', titulo: 'Um espaço só seu',
-    foto: { src: consultorio, alt: 'Consultório da Júnia, com sofá azul, poltrona rosa e estantes de madeira', real: true },
+    foto: { src: consultorio, alt: 'Consultório da Júnia, com sofá azul, poltrona rosa e estantes de madeira', semFiltro: true },
     itens: ['Consultório reservado em Bairro, Cidade/UF', 'Ambiente acolhedor e com sigilo garantido', 'Fácil acesso e estacionamento próximo'],
   },
 ]
