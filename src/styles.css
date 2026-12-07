@@ -314,9 +314,9 @@ footer .cvv b{color:var(--ink);font-weight:600}
   .hero .txt{gap:clamp(14px,3.2vh,30px)}
   .hero h1{font-size:min(6.4vw,9.6vh)}
   .hero .vis{width:min(520px,100%,calc((100svh - 190px) * .77))}
-  .manif{padding-block:clamp(56px,13vh,220px)}
+  .manif{padding-block:clamp(56px,13vh,220px);min-height:100vh;min-height:100svh;display:grid;align-items:center}
   .manif .eyebrow{margin-bottom:clamp(20px,4.5vh,40px)}
-  #manifesto{font-size:min(4.1vw,6.4vh)}
+  #manifesto{font-size:min(4.2vw,7.8vh,70px);max-width:33ch;text-wrap:balance}
   .manif .sign{margin-top:clamp(24px,5.5vh,56px)}
   .sobre,.passos,.atend,.faq{padding-block:var(--pad)}
   .sobre .pwrap{max-width:calc((100svh - 2 * var(--pad)) * .8)}
