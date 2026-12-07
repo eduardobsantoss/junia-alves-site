@@ -67,10 +67,11 @@ export function initMotion() {
       .from('.h-pop', { y: 40, opacity: 0, scale: 0.9, duration: 1.1, stagger: 0.12 }, 1.1)
       .from('.nav .row>*', { y: -30, opacity: 0, duration: 1, stagger: 0.08 }, 0.3)
       .fromTo('#heroMono path', { strokeDasharray: 1, strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 2.6, stagger: 0.35, ease: 'power2.inOut' }, 0.2)
-    gsap.to('#heroImg', { scale: 1.12, yPercent: 6, ease: 'none', scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true } })
+    // fromTo com immediateRender: false, para partir do estado final da entrada e não do inicial (senão há um salto ao começar a rolar)
+    gsap.fromTo('#heroImg', { scale: 1, yPercent: 0 }, { scale: 1.12, yPercent: 6, ease: 'none', immediateRender: false, scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true } })
     gsap.to('.hero .txt', { yPercent: -14, opacity: 0.25, ease: 'none', scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true } })
-    gsap.to('.chip-card.c1', { y: -80, ease: 'none', scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true } })
-    gsap.to('.chip-card.c2', { y: -160, ease: 'none', scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true } })
+    gsap.fromTo('.chip-card.c1', { y: 0 }, { y: -80, ease: 'none', immediateRender: false, scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true } })
+    gsap.fromTo('.chip-card.c2', { y: 0 }, { y: -90, ease: 'none', immediateRender: false, scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true } })
 
     // manifesto acende palavra a palavra
     ScrollTrigger.create({ trigger: m, start: 'top 80%', end: 'bottom 40%', scrub: true, onUpdate: s => { const n = Math.round(s.progress * words.length); words.forEach((w, i) => w.classList.toggle('on', i < n)) } })
