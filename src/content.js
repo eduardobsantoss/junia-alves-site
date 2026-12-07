@@ -1,5 +1,7 @@
 // Conteúdo do site. Para trocar textos, links e itens das listas, edite aqui; o layout fica nos componentes.
 
+import consultorio from './assets/img/consultorio.webp'
+
 export const KIWIFY = 'https://pay.kiwify.com.br/6UQoaHd'
 export const INSTAGRAM = 'https://www.instagram.com/juniaalvespsi/'
 export const CRP = 'CRP 00/00000'
@@ -53,7 +55,7 @@ export const modos = [
   },
   {
     tipo: 'Presencial', titulo: 'Um espaço só seu',
-    foto: { src: 'https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=1200&q=80', alt: 'Poltrona em ambiente tranquilo' },
+    foto: { src: consultorio, alt: 'Consultório da Júnia, com sofá azul, poltrona rosa e estantes de madeira', real: true },
     itens: ['Consultório reservado em Bairro, Cidade/UF', 'Ambiente acolhedor e com sigilo garantido', 'Fácil acesso e estacionamento próximo'],
   },
 ]

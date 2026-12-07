@@ -1,3 +1,4 @@
+import juniaSobre from '../assets/img/junia-sobre.webp'
 import { creds } from '../content.js'
 import { Icone } from './icons.jsx'
 
@@ -6,7 +7,7 @@ export default function Sobre() {
     <section className="sobre ctx-b grain g" id="sobre">
       <div className="in wrap">
         <div className="pwrap">
-          <div className="photo ph ph-empty"><div className="ph-label"><b>Foto da Júnia</b><span>Retrato para a seção Sobre</span></div></div>
+          <div className="photo ph ph-real"><img src={juniaSobre} alt="Júnia Alves sentada, sorrindo" loading="lazy" /></div>
           <div className="badge" aria-hidden="true">
             <svg viewBox="0 0 150 150" id="badgeRing"><defs><path id="circ" d="M75 75m-58 0a58 58 0 1 1 116 0a58 58 0 1 1-116 0" /></defs><text><textPath href="#circ">acolhimento · escuta · cuidado · </textPath></text></svg>
             <Icone />

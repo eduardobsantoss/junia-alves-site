@@ -1,3 +1,4 @@
+import juniaTopo from '../assets/img/junia-topo.webp'
 import { CRP, heroMeta } from '../content.js'
 import { Arrow, Monitor, Mono, Pin } from './icons.jsx'
 
@@ -17,7 +18,7 @@ export default function Hero() {
           <div className="meta h-fade">{heroMeta.map(m => <span key={m}>{m}</span>)}</div>
         </div>
         <div className="vis">
-          <div className="arch ph" id="heroPh"><img id="heroImg" src="https://images.unsplash.com/photo-1519710164239-da123dc03ef4?auto=format&fit=crop&w=1100&q=80" alt="Ambiente claro e acolhedor com planta e poltrona" /></div>
+          <div className="arch ph ph-real" id="heroPh"><img id="heroImg" src={juniaTopo} alt="Júnia Alves sorrindo, de lado, olhando para a câmera" /></div>
           <div className="chip-card c1 h-pop"><i><Monitor /></i><span><b>Sessões online</b>De qualquer lugar do Brasil</span></div>
           <div className="chip-card c2 h-pop"><i><Pin /></i><span><b>Consultório</b>Espaço reservado e tranquilo</span></div>
         </div>
